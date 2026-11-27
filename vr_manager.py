@@ -21,7 +21,7 @@ gi.require_version("Gio", "2.0")
 gi.require_version("Gdk", "4.0")
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
 
-APP_ID = "org.leleya.VrManager"
+APP_ID = "org.leleya.VrManagerGtk"
 
 HOME = Path.home()
 STEAM = HOME / ".local/share/Steam"
@@ -258,7 +258,7 @@ def app_icon_name() -> str:
     display = Gdk.Display.get_default()
     if display is not None:
         theme = Gtk.IconTheme.get_for_display(display)
-        if theme.has_icon("vr-manager"):
+        if theme.has_icon("vr-manager-gtk"):
             return "vr-manager"
     return "applications-games-symbolic"
 

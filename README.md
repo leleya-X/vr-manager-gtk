@@ -1,4 +1,4 @@
-# VR Manager
+# VR Manager GTK
 
 一个 **libadwaita（GTK4 + Adwaita）** 小工具，把「在 Linux 上折腾 VR」的两件麻烦事收进两个页面：
 
@@ -14,14 +14,14 @@
 AUR 风格的本地包，`yay` 可直接构建安装：
 
 ```bash
-cd vr-manager
+cd vr-manager-gtk
 yay -Bi .        # 或：makepkg -si
 ```
 
-包名 `vr-manager`，装到 `/usr/bin/vr-manager`，附带桌面入口与图标。
+包名 `vr-manager-gtk`，装到 `/usr/bin/vr-manager-gtk`，附带桌面入口与图标。
 依赖 `python`、`python-gobject`、`gtk4`、`libadwaita`；可选 `protontricks`、`monado`、`wivrn`、`nvidia-prime`。
 
-仓库里同时保留开发用的 `./vr-manager` 启动器（直接跑当前目录的脚本）。
+仓库里同时保留开发用的 `./vr-manager-gtk` 启动器（直接跑当前目录的脚本）。
 
 ## 依赖
 
@@ -39,11 +39,11 @@ yay -Bi .        # 或：makepkg -si
 ## 用法
 
 ```bash
-vr-manager                        # 打开窗口（开发时用 ./vr-manager）
-vr-manager --page proton          # 直接进「Win 程序」页
-vr-manager --select <appid>       # 预选某个容器（compatdata 目录名）
-vr-manager --start-profile "Monado 虚拟头显"   # 启动时自动拉起该 profile
-vr-manager --selftest             # 不开 GUI，打印 GPU / runtime / 容器 / 检查结果
+vr-manager-gtk                    # 打开窗口（开发时用 ./vr-manager-gtk）
+vr-manager-gtk --page proton          # 直接进「Win 程序」页
+vr-manager-gtk --select <appid>       # 预选某个容器（compatdata 目录名）
+vr-manager-gtk --start-profile "Monado 虚拟头显"   # 启动时自动拉起该 profile
+vr-manager-gtk --selftest             # 不开 GUI，打印 GPU / runtime / 容器 / 检查结果
 ```
 
 ### 主菜单
