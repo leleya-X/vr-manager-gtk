@@ -46,14 +46,6 @@ vr-manager-gtk --start-profile "Monado 虚拟头显"   # 启动时自动拉起�
 vr-manager-gtk --selftest             # 不开 GUI，打印 GPU / runtime / 容器 / 检查结果
 ```
 
-### 主菜单
-
-标题栏右侧的 ☰：
-
-- **首选项**（`Ctrl+,`）：新建 profile 是否默认 prime-run、切换 OpenXR runtime、重置 profile、清空运行日志
-- **关于 VR Manager**（`F1`）：版本与项目信息
-
-![首选项](screenshots/preferences.png)
 
 ### 机器配置页
 
@@ -101,12 +93,6 @@ profile 保存在 `~/.config/vr-manager/profiles.json`；
 - **深度测试**：进容器跑 `wine reg query "HKCU\Software\Wine\VR"`，验证注册表真的可读（30~120 秒，异步不卡界面）。
 
 
-## 界面
-
-基于 libadwaita：`Adw.ApplicationWindow` + `Adw.ToolbarView` + `Adw.ViewSwitcher` 做顶部切换，
-`Adw.PreferencesPage` / `Adw.PreferencesGroup` / `Adw.ActionRow` 组织内容，
-`Adw.ToastOverlay` 做提示，`Adw.AlertDialog` 做确认，`Adw.StatusPage` 做空状态。
-跟随系统亮/暗色主题，不需要自己写 CSS（只留了几个状态色的小类）。
 
 
 ## 已知限制
