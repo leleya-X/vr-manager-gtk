@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=VR Manager
+GenericName=VR Runtime Manager
+Comment=Manage OpenXR runtimes (Monado/WiVRn) and Proton containers
+Exec=vr-manager
+Icon=vr-manager
+Terminal=false
+Categories=Settings;Utility;
+Keywords=VR;OpenXR;OpenVR;Monado;WiVRn;Proton;Wine;xrizer;
+StartupNotify=true
